@@ -10,7 +10,7 @@ env:
   RESOURCE-GROUP: rg-eshoponweb-testwebapp
   LOCATION: centralus
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: 7b05673d-77b1-45d7-8ec7-c1438085b9be
+  SUBSCRIPTION-ID: 416ea8e4-abf4-40a9-925e-7312630f569f
   WEBAPP-NAME: eshoponweb-webapp-ka1
 
 
